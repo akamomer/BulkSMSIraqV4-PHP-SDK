@@ -16,5 +16,7 @@
   },
   "require": {
     "php": ">=7.4"
-  }
+  },
+  "abandoned": "akamomer/bulksmsiraq-sdk-v5",
+  "homepage": "https://bulksmsiraq.com/docs/"
 }
